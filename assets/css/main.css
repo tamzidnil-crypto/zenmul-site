@@ -120,7 +120,7 @@ body.nav-open .burger i:nth-child(3) { transform: translateY(-6.5px) rotate(-45d
 #graph { width: 100%; height: 100%; }
 .hero .wrap { position: relative; z-index: 1; }
 .hero__copy { max-width: 60rem; margin-inline: auto; text-align: center; }
-.hero__copy .badge, .hero__copy .lede { margin-inline: auto; }
+.hero__copy .badge, .hero__copy .lede, .hero__copy .note { margin-inline: auto; }
 .hero-actions { justify-content: center; }
 .stats { justify-content: center; }
 .hero h1 { font-weight: 500; letter-spacing: 0.02em; }
@@ -244,6 +244,9 @@ body.nav-open .burger i:nth-child(3) { transform: translateY(-6.5px) rotate(-45d
 .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); }
 .plan { background: rgba(12,13,16,0.88); padding: clamp(1.4rem, 2.2vw, 2rem); display: flex; flex-direction: column; }
 .plan--featured { background: var(--bg-lift); }
+.plans--1 { grid-template-columns: 1fr; margin-top: 2rem; }
+.plans--1 .plan { border-left: 3px solid var(--accent); }
+.plans--1 .plan h3 { color: var(--accent); }
 .plan h3 { margin-bottom: 1.1rem; }
 .plan__price { font-family: var(--mono); font-size: 1.85rem; letter-spacing: -0.04em; }
 .plan__per { font-family: var(--mono); font-size: 0.75rem; color: var(--faint); margin: 0.25rem 0 1.5rem; }
@@ -281,6 +284,7 @@ html.intro .line > span { transform: translateY(115%); }
 
 /* --- 15. Responsive ------------------------------------------------------ */
 @media (min-width: 1001px) {
+  .steps--3 { grid-template-columns: repeat(3, 1fr); }
   .page { padding-left: var(--rail); }
   .header { padding-left: calc(var(--rail) + clamp(1.25rem, 4vw, 3rem)); }
 }
@@ -332,6 +336,7 @@ html.intro .line > span { transform: translateY(115%); }
 
 .prose p { font-family: var(--mono); font-size: 0.92rem; max-width: 68ch; margin-bottom: 1.1rem; }
 .mono { font-family: var(--mono); font-size: 0.9rem; color: var(--sub); }
+.section .hero-actions { justify-content: flex-start; }
 .note { margin-top: 2rem; font-family: var(--mono); font-size: 0.82rem; color: var(--faint); max-width: 72ch; }
 .tag { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); border: 1px solid rgba(255,91,68,0.4); padding: 0.2rem 0.45rem; margin-left: 0.5rem; vertical-align: middle; }
 
