@@ -247,6 +247,7 @@ body.nav-open .burger i:nth-child(3) { transform: translateY(-6.5px) rotate(-45d
 .plans--1 { grid-template-columns: 1fr; margin-top: 2rem; }
 .plans--1 .plan { border-left: 3px solid var(--accent); }
 .plans--1 .plan h3 { color: var(--accent); }
+.plans--2 .plan .mono { margin-bottom: 1.5rem; }
 .plan h3 { margin-bottom: 1.1rem; }
 .plan__price { font-family: var(--mono); font-size: 1.85rem; letter-spacing: -0.04em; }
 .plan__per { font-family: var(--mono); font-size: 0.75rem; color: var(--faint); margin: 0.25rem 0 1.5rem; }
@@ -285,6 +286,7 @@ html.intro .line > span { transform: translateY(115%); }
 /* --- 15. Responsive ------------------------------------------------------ */
 @media (min-width: 1001px) {
   .steps--3 { grid-template-columns: repeat(3, 1fr); }
+  .plans--2 { grid-template-columns: repeat(2, 1fr); }
   .page { padding-left: var(--rail); }
   .header { padding-left: calc(var(--rail) + clamp(1.25rem, 4vw, 3rem)); }
 }

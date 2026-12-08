@@ -19,17 +19,17 @@
     { "source": "/blog/unemployment-claim-tax-rate", "destination": "/blog", "permanent": true },
     { "source": "/blog/quit-fired-laid-off", "destination": "/blog", "permanent": true },
     { "source": "/blog/respond-unemployment-claim-notice", "destination": "/blog", "permanent": true },
-    { "source": "/blog/unemployment-hearing-prep", "destination": "/blog", "permanent": true }
+    { "source": "/blog/unemployment-hearing-prep", "destination": "/blog", "permanent": true },
+    { "source": "/retail-deductions", "destination": "/", "permanent": true },
+    { "source": "/blog/walmart-target-deductions-new-suppliers", "destination": "/", "permanent": true },
+    { "source": "/blog/walmart-deduction-codes-apdp", "destination": "/", "permanent": true },
+    { "source": "/blog/target-synergy-dispute-limits", "destination": "/", "permanent": true },
+    { "source": "/blog/five-documents-deduction-disputes", "destination": "/", "permanent": true },
+    { "source": "/blog/which-deductions-to-dispute", "destination": "/", "permanent": true }
   ],
   "headers": [
     {
       "source": "/assets/img/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800" }
-      ]
-    },
-    {
-      "source": "/assets/video/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=604800" }
       ]
