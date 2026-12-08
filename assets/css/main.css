@@ -345,6 +345,7 @@ html.intro .line > span { transform: translateY(115%); }
 .ticks { list-style: none; }
 .ticks li { position: relative; padding: 0.55rem 0 0.55rem 1.6rem; font-family: var(--mono); font-size: 0.86rem; color: var(--sub); border-bottom: 1px solid var(--line-soft); }
 .ticks li::before { content: "+"; position: absolute; left: 0; color: var(--accent); }
+.case .ticks + h3 { margin: 2rem 0 0.6rem; }
 
 /* --- 18. Social icons ----------------------------------------------------- */
 .social { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1.2rem; }
